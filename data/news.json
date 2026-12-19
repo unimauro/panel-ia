@@ -1,97 +1,328 @@
 {
- "updated": "2026-12-19T16:16:22.916294+00:00",
+ "updated": "2026-12-19T20:43:12.563502+00:00",
  "count": 60,
  "items": [
   {
-   "title": "A.I. Is About to Expose Just How Much Scientific Research Is Fraudulent",
-   "url": "https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html",
+   "title": "Scaling LLM Context Up to 10M Tokens with Latent Sparse Attention",
+   "url": "https://github.com/Prefrontal-AI/latent-sparse-attention",
    "source": "Hacker News",
    "lang": "en",
-   "published": "2026-12-19T16:15:00Z"
+   "published": "2026-12-19T20:32:13Z"
   },
   {
-   "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
-   "url": "https://myenhancer.com",
+   "title": "How I make AI doomscroll for me",
+   "url": "https://antonioferrara.me/posts/ai-doomscroll/",
    "source": "Hacker News",
    "lang": "en",
-   "published": "2026-12-19T16:05:56Z"
+   "published": "2026-12-19T20:26:26Z"
   },
   {
-   "title": "Show HN: Make gift wrap with fluid marbling and AI photo remix, pick it up today",
-   "url": "https://WrapPresents.com",
+   "title": "UW Nobel laureate David Baker apologizes as AI review flags papers",
+   "url": "https://www.seattletimes.com/seattle-news/uw-nobel-laureate-david-baker-apologizes-as-ai-review-flags-papers/",
    "source": "Hacker News",
    "lang": "en",
-   "published": "2026-12-19T15:59:50Z"
+   "published": "2026-12-19T20:24:35Z"
   },
   {
-   "title": "Ask HN: What's the least AI-sounding AI?",
-   "url": "https://news.ycombinator.com/item?id=50966256",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T15:53:36Z"
-  },
-  {
-   "title": "A Rust implementation of the conceptual linker from Linkers and Loaders",
-   "url": "https://github.com/aimannajjar/linkers_loaders",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T15:44:03Z"
-  },
-  {
-   "title": "AstraOne. OSS AI control layer for macOS",
-   "url": "https://github.com/mrdulasolutions/AstraOne",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T15:42:34Z"
-  },
-  {
-   "title": "Forty AI agents took a food multinational apart and extracted 37GB of data",
-   "url": "https://www.lupovis.io/blog/forty-ai-agents-food-multinational-operator-files-teardown",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T15:40:40Z"
-  },
-  {
-   "title": "AI threat to privacy attracts scrutiny in Senate",
-   "url": "https://www.politico.com/news/2026/12/17/ai-threat-to-privacy-attracts-scrutiny-in-senate-01217202",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T15:37:20Z"
-  },
-  {
-   "title": "Crean falso abogado con Inteligencia Artificial y estafan con miles de dólares a familias de inmigrantes",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRzNvc2F4eUJyNDhkNm43NVJUa0ZYcHlkWFd2QTBTaDBkdWF6Y2d3eG1laDh0NUpGWFZiREVzVzc3NnN6ZHlZUVNOQllQX2FOQUZ2ZU9YM0lraGhaVmVfUDNTWVZGMFZ6N1VLVURGaDFnVmJtZ0I4ejNtb0M0eW1yUmxfTGZjYjhsYk0wVGRhT1NXNThVZHNzZWpiWDNxR3JUT2xYMTlDSWt1ZEJoVkV3SVVxb1JRQ2hocW1faVlGRE8yb3EzMjZVM010aldXaVNZcy1ycll3?oc=5",
-   "source": "Univision",
+   "title": "Regulador de India propone restricciones en redes sociales para menores, pero no su prohibición",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb1VTeXlGZjJwOW5ubFFHRHp5eS04aWdneG5FeW04WHVQc3gyM3RfdTQtbU5fZlJ0bUNmbzd6WUczVnRxZ2ZoZ2p6U3ExTm1KYU5yOFg1d3R0WDZKV1AxSjZpc253eC1qbFQ0WXFpTk93MmhMU0hlUEFkZXh4RnQ4OEtJU2ZoZTdKaWNEUjZ3dGctMEpqWFFKNm9keHJGZU43cmxQWldfQ0IweExaeWVJTzgyNzltdEFoejhkWm5hanNaZG5CbXc1aWNFdXQyMU40anfSAdcBQVVfeXFMTVFQUVZyX3liejA1N2R2YjN2NlZsSnFnRE1qbWtWb1ljNjdUWnRyVnlEMkE4b3dQRmFTcjFLUEZtZEhkcDR3aEptem5fVkxmbW5aeXdGYW1icFkyTVNsMWtheVlRMGkwd0hydThKWkZJd3NucDFfU3l4QnJxNkFvV3pwRUVoX2l2VFI4U3hvMHFERjFZd2lrUHUteWN3OVBCdVBEWFdjNWw3SmYtSUY5X3E4a2lDUkVYS2RZWkVIb0pIckFEbHdENFlwMnJPMnk0U2ZJLTc0eVE?oc=5",
+   "source": "El Economista",
    "lang": "es",
-   "published": "2026-12-19T15:36:04+00:00"
+   "published": "2026-12-19T20:14:46+00:00"
   },
   {
-   "title": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
-   "url": "https://news.ycombinator.com/item?id=50966033",
+   "title": "Show HN: VeriLine – SoC Approval and LLM gateway attestation for AI code",
+   "url": "https://veriline.org",
    "source": "Hacker News",
    "lang": "en",
-   "published": "2026-12-19T15:35:35Z"
+   "published": "2026-12-19T20:13:15Z"
   },
   {
-   "title": "The Billion-Dollar Bet Against Today's AI Visualized (Video-Essay)",
-   "url": "https://www.youtube.com/watch?v=4dxwk9834IU",
+   "title": "US cyber insurance claims hit record after surge in AI-powered attacks",
+   "url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94",
    "source": "Hacker News",
    "lang": "en",
-   "published": "2026-12-19T15:28:39Z"
+   "published": "2026-12-19T20:12:11Z"
   },
   {
-   "title": "Whistleblower warns FAA's hasty rollout of AI tool puts flying public at risk",
-   "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T15:28:06Z"
+   "title": "Meta usará lo que le contás a su inteligencia artificial para mostrarte publicidad en Facebook e Instagram",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNzVfVExMXzBEeFNBTXY1anlKdXZ3S2ZxbVdlXzVGMUJ1WkxIUGxqdVRVQmhXWU0yTHQxMXRYVDVKRnB3OTRCRUtndzY1Z3pDcjk2Y0pFdmw3YWw2NlY0R3BENFpnWXNDOWZoYVRGNEloV1duYkFQUlNXUnNkQUM1R3M1SlRJVGtOMmpnSWJ4T2lhcjdIMEJpWnVnWk5qUVN1RnZVSklNYzFfbjh2MmRjT3k3aFJ0WVN6UVJNdE9fY1pnbEwyMjg2VU1Pam5ZWFR0Mk9naTNDbGM1RTBLQWJ5a3NxNmVPTlXSAfsBQVVfeXFMT1Z1LTdtSWlGZ2t6S0FrMUhNQWU4Z3FfYlhPTVFvbDZTWTVKYnZaQ3RselY4anZhTTNfMFJacjcyU0tmMmVhcnBSdEI2aVljbU5TaW1JZkkwM0hULWluYy1NSHIwc2RZazQyR1NocmNtdEhGMEhUYlVzWExEMFdMcUt1aWNYN2JjV0FDZUVtTXducy0tVEF4dVdxX3J1S1oxLTRKZGh3UDcwR2xUVGM2SVU4dWZGbVVsZnpMWVBucUlySmJ6ZXYwSUFtZG9GX2dtaEQxOEhUUm5yWHRiSXh3TVNoOFh4ckk2NDhyc2doQjR4d1NNdkdiNUVZYkE?oc=5",
+   "source": "TN",
+   "lang": "es",
+   "published": "2026-12-19T20:10:01+00:00"
   },
   {
-   "title": "La Gioconda – AI Assisted Landscape Studies",
-   "url": "https://www.emre.computer/gioconda",
+   "title": "From 386DX to RTX: local model for the heavy work, cloud bots for review – FULL",
+   "url": "https://github.com/kahler-web/ai-building",
    "source": "Hacker News",
    "lang": "en",
-   "published": "2026-12-19T15:23:25Z"
+   "published": "2026-12-19T20:05:33Z"
+  },
+  {
+   "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+   "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T20:04:52Z"
+  },
+  {
+   "title": "Ask HN: How much has AI improved your work over the past 6 months?",
+   "url": "https://twitter.com/heymakio/status/2134046130199826696",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T20:04:38Z"
+  },
+  {
+   "title": "He Died in 1960. His New Show Just Dropped",
+   "url": "https://www.theatlantic.com/culture/2026/12/ai-clark-gable-king-of-hollywood/689859/",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T20:03:10Z"
+  },
+  {
+   "title": "We're Seeing a Desire for National AI Regulation",
+   "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T20:02:47Z"
+  },
+  {
+   "title": "Anthropic debates whether AI chatbot might deserve rights",
+   "url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T20:01:54Z"
+  },
+  {
+   "title": "Iterating with AI in Product Development",
+   "url": "https://boliv.substack.com/p/iterating-with-ai-in-product-development",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T19:56:42Z"
+  },
+  {
+   "title": "The Case Against Banning AI Chips to China",
+   "url": "https://www.theatlantic.com/international/2026/12/nvidia-huang-selling-chips/689862/",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T19:53:17Z"
+  },
+  {
+   "title": "Debian: My AI-assisted packaging workflow",
+   "url": "https://k1024.org/posts/2026/2026-12-19-debian-ai-assisted-packaging-workflow/",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T19:48:23Z"
+  },
+  {
+   "title": "¿Cuánta agua consume una conversación con inteligencia artificial? Un estudio lo revela",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmp1WjFxTDIzVzRhUkppcktHMzgwOHppdzd0RVhzaV9ma3JXMUFGdDVpYTRJcWZfalJfMzNYTTV5djFYcVB5bEZTMGpWZVB1TGhNS0xXZHFLYW9ESWRTakZOUkQxOHA2QUo1djdDMWRIcWFoSXRORWFlZXR3MHF4c0ZZYVFlTEpteEE2aDVud3NJVnFvYW14WXk0RzI2TmJHLTMtOVg0cjFZaWpNZWhmc2NLTjZMb0xYWHFZWXVkdG5qbzZO0gHYAUFVX3lxTFB1YzRjMF9pVGdEMmt6bzdRaDluZjlCeWFocWRkU1FaRjRoRHdGQWFYcWJCY1dtVDkzVy03Q0NxaTEydkI2WVI4SF9IZ1lhYlFna1ZaQzRjSk1LMmlwZTJXRU5CMERUT1NxazhOcjhUVFVoT1pRZndGWDVjU3dBa0M2MzBTbWxveVN1RlJWRThQX29fUXU0VDZyVzdYYzNlT0FsM3BibHNLVWNDajV3NW41UGtPVXZFcFlHMTNVd1drT0sxMWktbFp5M01kNk44eWpfaUQxLVI2OQ?oc=5",
+   "source": "Bloomberg Línea",
+   "lang": "es",
+   "published": "2026-12-19T19:45:45+00:00"
+  },
+  {
+   "title": "Sextorsión: utilizaba imágenes creadas con inteligencia artificial para ocultar su identidad y extorsionar a una mujer",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOXA5RTh4WTA3UnJoZE0zcnhTQ0xPUlFrcmd0aW9kdV9DZzhwVVNnMnRqZnlzX1hkQlpkLXktVVlRRkZEeHhrS21sVFJtR2pXMGJPYllURUFyN2lqR0c1Wnh0RjdqS2prbDRuU01WcmtMOFNKSGNZbC1WRTlCTXFHZDNLd2VaVEItVnhNUnd5VHFXUkF1SVgtZ0xSVmVNR2tuaWdBVC1Tel8tcGdRQWgxaEk4NU1yaC10dU0zc2Y4Mnp6YlE0MHBfNDI2cEpqMXoyR0RuNDNibnhXQ1dKd2tfNTZrUi1HY3VrOXZYMXFjRTh4dw?oc=5",
+   "source": "QZ | Noticias",
+   "lang": "es",
+   "published": "2026-12-19T19:43:30+00:00"
+  },
+  {
+   "title": "Jimmy Wales, Wikipedia y las ganas que tiene de poner a trabajar a la inteligencia artificial",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPek4tdUJ3RGpOU0R4RElOejRXbWlSajRCTzZTQl9USGN2RGZFamVPOFVOY3N5TlI3M1RsM1JOakEwVWljbFNNMjhDWU9JQkRjU29tOVJfVUNoOVZ6RWZpNDd6OHRpVngxQWNveDdxR2FGM0RyanRLcEJ6RGV3M0FzY0RWYnN1eFJteG1LdXkybUxEdmxxa1dhb1JVbGg?oc=5",
+   "source": "Microsiervos",
+   "lang": "es",
+   "published": "2026-12-19T19:33:50+00:00"
+  },
+  {
+   "title": "Four states are suing AI giants. New Mexico's Attorney General explains why",
+   "url": "https://text.npr.org/nx-s1-6081325",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T19:32:17Z"
+  },
+  {
+   "title": "Ask HN: How are you securing your web apps these days?",
+   "url": "https://news.ycombinator.com/item?id=50968983",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T19:23:58Z"
+  },
+  {
+   "title": "My Human-Crafted, AI-Assisted Writing Workflow",
+   "url": "https://thorsten-hans.com/my-human-crafted-ai-assisted-writing-workflow/",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T19:23:04Z"
+  },
+  {
+   "title": "Google impone nuevas reglas y aranceles para asistentes de inteligencia artificial externos conectados a Gm...",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOR0R4SVJRazNsSmFqNC1GU0hiUmxMcldSTU9nOHh1YXFBMC1lT010ckNGU0JWeWozXy12Zm04d0xoeXNpYk4tejl3WDNWLTlKMzFkcTVVZG9STFE0aFlnSUhNQXZ3LXZ4TWE4OTVaR09PaF9LMC13MGZXWGdSU1FGZWl3OUVhZTJ5VVJleERwWHlRbHVKUkdlSUJwRG9iQ3NVdnZTREVJR2lIWFc1R0cyclZLZ29rTFhwRkFEcWxIMkJScFIwZGVPUnNwdUNSUzNvODNHcE4xMFhmQWtJNmpkX0ptVVZRV2xBNlNObVFjQlY3MlptNlp4VlRTc0NlNExCei1UYkM2QkVhODIwaWpj0gGPAkFVX3lxTE5HRHhJUlFrM2xKYWo0LUZTSGJSbExyV1JNT2c4eHVhcUEwLWVPTXRyQ0ZTQlZ5ajNfLXZmbTh3TGh5c2liTi16OXdYM1YtOUozMWRxNVVkb1JMUTRoWWdJSE1BdnctdnhNYTg5NVpHT09oX0swLXcwZldYZ1JTUUZlaXc5RWFlMnlVUmV4RHBYeVFsdUpSR2VJQnBEb2JDc1V2dlNERUlHaUhYVzVHRzJyVktnb2tMWHBGQURxbEgyQlJwUjBkZU9Sc3B1Q1JTM284M0dwTjEwWGZBa0k2amRfSm1VVlFXbEE2U05tUWNCVjcyWm02WnhWVFNzQ2U0TEJ6LVRiQzZCRWE4MjBpamM?oc=5",
+   "source": "Rosario3",
+   "lang": "es",
+   "published": "2026-12-19T19:23:00+00:00"
+  },
+  {
+   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T19:18:21Z"
+  },
+  {
+   "title": "US power grid giant warns of 2027 blackouts over AI demand",
+   "url": "https://www.techradar.com/ai-platforms-assistants/us-power-grid-giant-warns-of-mid-2027-blackouts-over-ai-demand-controlled-customer-outages-could-hit-washington-dc-region-without-urgent-action",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T19:16:31Z"
+  },
+  {
+   "title": "Show HN: A terminal-native lore game (2026 AI), written in Rust+ratatui",
+   "url": "https://gitlab.com/snipedbywifi/trawminal",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T19:08:13Z"
+  },
+  {
+   "title": "Ask HN: How could an AI slowdown be made viable?",
+   "url": "https://news.ycombinator.com/item?id=50968692",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T18:59:41Z"
+  },
+  {
+   "title": "The AI Party: Britain's First Agentic MPs",
+   "url": "https://mectors.medium.com/introducing-the-ai-party-britains-first-agentic-mps-4ba937b9e4b5",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T18:53:32Z"
+  },
+  {
+   "title": "It's Time to Declaude",
+   "url": "https://twitter.com/ylecun/status/2134295429923676256",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T18:51:14Z"
+  },
+  {
+   "title": "Show HN: Generate clip-art word posters from 2005",
+   "url": "https://postermaker2000.com/",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T18:50:39Z"
+  },
+  {
+   "title": "AI will redraw the boundaries of companies",
+   "url": "https://economist.com/finance-and-economics/2026/12/17/ai-will-redraw-the-boundaries-of-companies",
+   "source": "Hacker News",
+   "lang": "en",
+   "published": "2026-12-19T18:48:41Z"
+  },
+  {
+   "title": "El paisaje humano tras la inteligencia artificial generativa",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbXp0d0tFc1FILUs2aDVDRGdzZ2NCV3cwdER1TUN6STZDVkUxR0llMWp6cFpTWnBldkxwMF9QQjJ5c01wd0ZkZHZWSXd2VURDdEJkYXdER1ppcHlCSTk3WHNGUmxZbm10QUNOYlZkMmFkRnVtYTU3eWt6alJGRHM1WVJQRE1jUkR0TXBRLU1xMm41WklNRFpqQTMtdkw?oc=5",
+   "source": "Insurgencia Magisterial",
+   "lang": "es",
+   "published": "2026-12-19T18:30:00+00:00"
+  },
+  {
+   "title": "La última fotografía de Meghan Markle desata la polémica: ¿ha utilizado inteligencia artificial?",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTHNDVFlGdFlyZ1AwekpPaDg1YVlqYWJqT0FrbWxlSlp0elJLSWxPMEc0RDI4NUx5c2c1a29Iby1iYnd1bXVZajFXYW5FbV9RWDNoenhyNXFjWjFxcC1yZnZKT3NGRzR4VUV0WF93X1VkMHEydHRvUkdDRklWc0JxdmxqUFNSNkxLekJkZENyeGZGOWhIcTVRS3dHbGdSSHAyb0QybjUySS0xbUd6dzZrcUZrWGZGMklVcFdONlhzMDgyQjNOZGlZMk1yNzZZR0Q0ZHBfLVE2ZjV0QdIB3wFBVV95cUxQUzFEX2dTdmd4M0tlWHJnMFc1WlRZU3VXUG9ocVRNNW11WDdhM0gzS1FyZmtHdFZHNV9lRGswUEEtY25teUp6Mzh4TlFSSldfSkFqT2VJcHcxenRXdjVEXzNRcHNoOENyVVZQYTgzb1B6TlBXbHJlYjlnTG14c0RmMFNvQU1RQmczLUktVVdIZjZDZldEdzItbExHaGdodWpISUNaQTV3dkx4eG44amU1bm9OSXJTMktodTVQLTBxeHJWYXpYZ2RJWXpMUHRzX2o5QnlxdHR3WnZRWXJGS2VN?oc=5",
+   "source": "MUNDIARIO",
+   "lang": "es",
+   "published": "2026-12-19T18:07:00+00:00"
+  },
+  {
+   "title": "Imputaron a un joven de 22 años por sextorsión con perfiles creados con inteligencia artificial",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbm1qX090TzZFdFdULWZwVzFtOXo5a2tuZXBDMkFHSjNfSjhoMkZtZWg0MW5qQ3hmR0FRc3NyT3dLcHl0dHVLNFBWR1E4a2d6WVNETUZPaHdjU1lYb2FaUVA0WGJQTm5Kb2lUYl9rbTdWNkZYRGdUQXRiWU1ScXlZUUJCZ2xUblBscXk5UVp4RDYwcTJPcVg3M2pWV2lNQ29TOVZHOTJ6X0xCMk9OSnhWOVVSTUlxVU04MGFJYV8zYUhzZ1JC?oc=5",
+   "source": "somosciclico.com",
+   "lang": "es",
+   "published": "2026-12-19T18:02:21+00:00"
+  },
+  {
+   "title": "NeurIPS 2026: la inteligencia artificial gana en eficiencia, sin embargo aún no es confiable",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZWR5UXM3NVhnZHdGcUJxQ0RWU3FOX25Ocm5EUkRxQTBMeU90eURIbmQ3cmFXQWdSdTBDTmN1V2FSSnlvcnU2WlRiN2s2QVYwQ21ESHU5MEdFVDFjVDMzLW5rRUZ6QmR0LVlJQWJoLXZjUlFYVTUySXdZRVRHa0EwWHRpY0RMUGY0cmFtSEtjMm1odzA?oc=5",
+   "source": "Crónica Viva",
+   "lang": "es",
+   "published": "2026-12-19T17:46:15+00:00"
+  },
+  {
+   "title": "Mistral 5 cambia su licencia para las grandes empresas",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEtndWRWVzFjZXUwSm5ZMS1YUmhqVDI0Vk1YamtlSlRaX190aElvN3BlUkdjZHhzR0xncmdOb0JEYlpxbWRDakJSOUE4WDlKaHJ2Y0ZPRkpETlFUdF93RDQzQ01URDc4VUM3WDdxM1lzTXdOZXFTZDFCdllHTGF1bU5aMl9pUXM2S0dIWEg4UUNadDgwRXZidVRCd0ZIUktqcjdKX09NNUFLbTc1Znc?oc=5",
+   "source": "La Ecuación Digital",
+   "lang": "es",
+   "published": "2026-12-19T17:45:14+00:00"
+  },
+  {
+   "title": "Renuncia otro ingeniero de Google por riesgos de la inteligencia artificial: \"Avanza demasiado rápido\", advierte",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNelNiOFlfZVZVdlpNWkM4YjZRVnZrOTBOSFlrZXE3SVkwcUo2ek5XTkZmSzY1UUtOM0h3cTlXZVh5Nl8tblI2bWRBTzVXa2RzNnNuTXlvOGR4WnIxV1VZTlgwLWEtdkRIY2xRUzVYWFZhVm83N1RqZWZiTVc2Q0xBNUVBNUVNS2dWajIwa1loc01XWGdGekZOSzJ2QlVpNjJ4MkdGa1QzZGFMbU5SM3F0aXF2MVE3bjFlcEVHX2xCYm9GcHpDRTdkM3AwOEZvQTVWV3JuNHY5TzcwUQ?oc=5",
+   "source": "José Cárdenas",
+   "lang": "es",
+   "published": "2026-12-19T17:38:28+00:00"
+  },
+  {
+   "title": "El Sescam analiza los retos jurídicos de la inteligencia artificial en la gestión sanitaria",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSE4wc1dSZ2tZdWFoWHlUYzZ0M1M5QmQzNTZYMEZGbGNhNjZZeWJwVjJlQ3dzbWVHeFlWbmJNVmJPUUZmdW9MOTZOVWp3bXA5UVRuR0dONHFvZVVLWmRGdUp4dUc2Vk5ZVnNiT2ZlQnFwVE5LeVd3UXhCenV1a1ZybHZlQ2NLaVg2Y0J2QkNpaW1zV3hVR284Q2c0dUpJNGNfYmF5cld4YkJzWEp1MnRYY0RTa0c0NmpVaDVsczRpeVFOX2d6Qi1vTDhB0gHPAUFVX3lxTE51emVvN2QwNVVQRHk2Qzh3NkZuRWVIZFFRbG1GUW1GbjJJM3FzenVRa1ZYaTVHX1ZXQjNDbk04dlNzSUR6TVRxYmFVNWtSdVIyV2N4aHlIOVN1akszdkRaVmVIWmpUNmZEbnpqYXZzVEMxOXQ2THFtVklpczRSTGV5SV9mYjFacVYzZDBrU3dnMlJFUWZvTjlacTRPT3o1Yi1SYnFwZndjOEJKc1F2NEJqNHhWenJ3MGQtQjZqelRkSFJ6MkQ3eFJKaFBjS0xidw?oc=5",
+   "source": "ABC",
+   "lang": "es",
+   "published": "2026-12-19T17:32:58+00:00"
+  },
+  {
+   "title": "Nintendo usará la IA para reducir el tamaño de sus juegos para acabar con las Game-Key Cards",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOZmhpTWhJYnZKY2RETGNyUVdpZGxDSXZIRlNNVWkyY0N4N1pNaW1nY0lpS2dzNnpHTWlWd0hPNGhaREpiWjVXVWt2ZW01Qkt2R1QxUVFvdjZ1MTFkaUF3MFA0Q0V2X0UzdFEyMDRmazRWU2xKamFnYTBpa0p0MmFSSmd2cUNYSTFRZlZEc3R6ZTZvRy1idkt4Sll5d2h3b25lS1lwUEdQdUZJbXRNNkNJb1VpQUhsbnJzVkp6UFZfbG5BaGMtaEpkY3ZqRDRJdWxHX1h4ajVnRzNxbjRCNW5JaGxEVFRJRDJ4UGY0enRReFhLQ0ZidWhj?oc=5",
+   "source": "El Chapuzas Informático",
+   "lang": "es",
+   "published": "2026-12-19T17:29:33+00:00"
+  },
+  {
+   "title": "Inteligencia artificial incrementa el riesgo de estafas durante las compras navideñas: 10 recomendaciones que los costarricenses deben saber para evitar caer en fraudes",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNUnZGRzlqTXJaLUU0c0RRbUMwZm1NNVg1eW5IaW41OWd3Q1lnZnlUSzNvd1dTOUZXZmZmaVNPZTRGeGc4TEJXSGI5WkdHLTJtSWg4ampxeDN1QzZZV3NtbTZzZGkxZmFxdy04TGdGUWV2OG9zSW11aFY4NzZibVRhZW5kcnFVdmVILURQTFBRRUdlcnREMnRyLWxRQnhJTHpHUU1aR2pRUE5SQ2hudjhvMUxIZEYzSjhDZTV1ejVpakpSSno1ejNnY2dfYkVsbHdVbHJwTmdSV1h5QmtJaUY2ZDU2d3NSazhSQkxKN0FwZVk5RTQycGhxbndkeXNpeFhJU1RGR0o3WjVjSE83SW1ER2RSaEJDQ0dLVWs1VF9oX0hvbW9BOVlGUWJmZE1Icng4YTEtUlZnVVFFd9IB1AJBVV95cUxNVmdpTHBRZmtUb2JtNXNmNVJhcW5VdVpXX3Z6dnJ2dVNUYklJcjFydUkxQVFPR3Ywbzc5Y0h3UWNNdlhpV2hpTGhfQkEybzJjc01BdC0wXzkzQVo2V04wMmJ5WUJ0c1BKWi1lMGtib0hIakotUW1OZVZIYmlYQTJPOGVDWnBweS0yQXRqSUJickZteTlNYXQ4N3h1UW1OdERvRTVVTVdiYUgtYmh3Mzhfd3pmRzJZQ3Frd2JjX1pIdkY4Wm9pM1M3bzBGeUJYMkl6bjN0MUpra3ZwT2RiSmpEWTFUOTBXMUtVMWE4cWFTLUZQa1pSZGE3U1NXVUt4dHJ4cVFFazVpREdOcHM4VnNfYVpEMm9EcnVSXzJGWUpTQTkyeWprYmpBbHZidlhTRUw4RGI4N01MT2lUcTFNQk0zLXhPbzl3Q3dDSXQxMlEtMDlSSGlT?oc=5",
+   "source": "Infobae",
+   "lang": "es",
+   "published": "2026-12-19T17:11:00+00:00"
+  },
+  {
+   "title": "Meta conectará su inteligencia artificial Muse con Facebook e Instagram para conocer los gustos de sus usuarios",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcGZEVlF4bUloZXlSRTI2R0NLZmQzWlgyYnNxMHlnSEhWSFRISkZjbkpsMERZQ3M0UWczcENsd0Mzc1FuMXJfR2pkOHZITFQzTzF1UUVFYlJ1UmFuTXBQeEk3OGtqQmxmejNfajNva3U1YmJqRVR5c1JOcF9RdDFYeEJuTEVHWV9za1M0eHdyb002LWhPOUlMTHJac2F3Ui1vdnNCVU9oeERFMzFoMDJqR2s2T2JURFhPT1ZubzBYSVBUWmw0UlBGRE5oVU05VWhfTW8zb2EwLVk1ZWZnTG44VDlWY1FXaXFG0gGDAkFVX3lxTE5NT0tIMXJkOWs0Yi1LUnFiakZYbDZ5WHRKTnQ3ZEpqZDF5QmVKTFQxOXc0WTBmUDVMQ3RFc1N6ZXBlUzI0UmpxY1JHY1pTelRhYnVIcnBfX08zMGZvc2lOckZyYTR2X0hWTjZ3dnZjRWlmUlVJS2xBV1U4WjJud2lfTklhVlZoWUk1STRlVnVucXp5YnVQUkRnbzQ0SDZEbUNrOXk0aWNUN3RaUUdtTXpyNTZVSXhEd3BXaXJqR3NmcTRnRGZ4ZDgySktwZFIzcWdfWnZ0M1REa3ZEMUNlSTJyeHA0WDY0SVNJRl9vMWVvVFN3ZFBSUElzSk5LWlRseUVsUHc?oc=5",
+   "source": "Infobae",
+   "lang": "es",
+   "published": "2026-12-19T17:03:00+00:00"
+  },
+  {
+   "title": "Estados Unidos analiza delegar a la IA parte del control del tráfico aéreo, reporta NYT",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNy1weHA3QXhlS0RNUFJ4UXJsRXZkNndONWUtQjRpZUtyYXZmMEhiQy1Hc3B0TlhoeGQxSDMxTk9wQmZIcUc0ZTZ0NkNfaXBybnFtVTN1eHhaTTRKaTdhSERmRXpoQWJoVFBlMkJFelNaNmVDRWpIYjVIVXdqWk5iLXVWN3pXMGxMN0hoTV9GNlQ1RDNsaVN0RWd6aTM4V2pILUZOcHNiWndfRTRkSGpaOHdDUnA2OGN1a09aQXM3Zmo?oc=5",
+   "source": "UnoTV",
+   "lang": "es",
+   "published": "2026-12-19T16:49:57+00:00"
+  },
+  {
+   "title": "La nueva inteligencia artificial de Google no espera su turno para hablar y corta a mitad de frase a quien ...",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEZhTEwzU3dvOUhMOUFFRUV3Yy14Q1BiWGtfS0o4NG9mOTdUbUhydm9wTE9SN1RDMmZuTVNzLU5Xb0NMa2VQUlc1aTlDMFprSlBXRFJCMkhJX180S1FIcGNmOXRxYlg2Y2k1eHNpWWJRMGxtRHA4Q3dvWm0zWXRvMFBBNi1WNmVDSmNvN0N0VVFtN2FJYkJHM01lUUxzU0HSAaQBQVVfeXFMUHpYSlpqVkVLTjEyYlRZNW95LTZxeDN5WHFpN3BtQkEzLXN3eGpMZTNUWjJ4eTVOT2d2enBBYV9SWjJ2eXQwSEpleVU3anVLVFdNakpzVzY5bUVaVUNHTENzaFktMDktSHYtSjZMU1RSZGgyTE5XTzI1Z3FITnhvV1E0cjZUMjBsUW8wN0pLWUFkSmtiRVhScmJnUjB6Z0FKbVM4eWY?oc=5",
+   "source": "OkDiario",
+   "lang": "es",
+   "published": "2026-12-19T16:30:25+00:00"
+  },
+  {
+   "title": "El gol de Maradona a Inglaterra en 1986, recreado con inteligencia artificial: ¡parece real!",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeWl5VzBQWGdwMl83U3NnbnRQSmtnbmpWR0k0VEc3RFpFdzE2cVFTUXJNZ2tWQjE5UDQzd1UxeDZvOFl3clB6eF9kSEpOaFFEQlFGVVhicWhicXhpNWVqc0ltN2FVN2pVRjF2bGtNdlBzTEpmWDRZa1QyckxZWmlGd3p4NkZUZmxWOHRoTU81MGxOOEFMVW05Z0stOTZZNUdGX3hHeUJTR0xXckpNVWpacUlFRnItdjlOOGtJRU1MSDlVSU9KSVUyTdIB2wFBVV95cUxPWENRTFktSUc5Q1VCRVpONW90Y20taVVyQTdKemF2TjRicmlRc0xJSW5Vcl9yMElxV1JSVGFGZjYyZk1hZE1xUUs1a0tBZ01ZWmxqNEkweHVFN1NZRTFwSnFuN2p5MUlSbXhCckoxRmFoMnVXOF80RlBTTGpUTnZuUEVELS1fYno2MTVMTWNhMk1CbmFVZTNBb21EcXItdWloc3RUQUpqTUVVbUlsT1JXU0FpbVI1dm9waXpVNHRjdlRub1dtTlE1cjByNDZQY2FxNXdMUkdMM19GTDQ?oc=5",
+   "source": "AS México",
+   "lang": "es",
+   "published": "2026-12-19T16:15:40+00:00"
+  },
+  {
+   "title": "Estados Unidos está considerando la posibilidad de aplicar la inteligencia artificial en el control del tráfico aéreo.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmRid0dPVFI4clpfblYwaXZ5dXUzUUdLOS1zUWZ5cncwdkVBRXlXQnlFa2NNOFVyRVVxazNRWlRDNHlrQ0JIVDU3b2dxcmktUGR5V1FtNXdUelpHSjNDRzBELThmcXBERndkQk8tMTFnNHBMTFJUeEZxQkQ1M2RYV2JhWkhrLURxTlJXZllkakEzUQ?oc=5",
+   "source": "Vietnam.vn",
+   "lang": "es",
+   "published": "2026-12-19T15:33:03+00:00"
+  },
+  {
+   "title": "Neel Nanda deja Google y advierte sobre la seguridad de la inteligencia artificial",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbTZBWjJ0cDlQTFJrSEdNdkVUVEJBeHBlR285M2xud0NHaWVQaFJtWnlwcjU2UXdTNktHdno3QlN3QUUzQ3BoZlNyWGN3QmhuU2FfUGJsc1RmYVF4aktVN3g2dkkwRzlUUWxIT2d3UkVpY2F6R1c5U3FLNzZ1cnJRQWRKeW1OalY5QV9raFRnVkI3c0t1NExoTUtIbkNjVlR4RUo3NklCNVFreEM1R2JwWnFYRnMwdTNnLVNOZVg0elbSAbQBQVVfeXFMT1l0Nk03TmI2bTNDNFZtcVh3cTBka1hSVldEVjhHZWEzYllmZENsSE5UbnJaeHFRNnctaHpGSGY2S01qYVVTLWpCOFVrSHJqcUFzazdudDhOQWRVQXhtSkF0WGw3OEJCTDZ5aW1ZUl9vNW40ZE95RjBVdEVSdXluZDZBME80MWlwcTlMSE1IQ3ItLXFHZ2loS081d0hHVU4ya2t4R2o0ZG1CbVZUN3VZWFJwdGNs?oc=5",
+   "source": "eltiempomx.com",
+   "lang": "es",
+   "published": "2026-12-19T15:24:48+00:00"
   },
   {
    "title": "Programación cuántica e inteligencia artificial: cómo Python y el software libre transformarán el desarrollo",
@@ -99,13 +330,6 @@
    "source": "somoslibres.org",
    "lang": "es",
    "published": "2026-12-19T15:16:14+00:00"
-  },
-  {
-   "title": "A college student used AI to reassemble shredded Epstei [video]",
-   "url": "https://www.youtube.com/watch?v=-10cRlg4pSk",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T15:16:13Z"
   },
   {
    "title": "Will Smith se sincera sobre su matrimonio con Jada Pinkett: “No ha sido fácil, pero es la mejor compañera que he tenido”",
@@ -120,20 +344,6 @@
    "source": "Diario Río Negro",
    "lang": "es",
    "published": "2026-12-19T15:09:48+00:00"
-  },
-  {
-   "title": "EFF Just the Links: Giving You Control over AI Overviews",
-   "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:56:12Z"
-  },
-  {
-   "title": "Show HN: Elephant, donate your disk space to your favorite archive",
-   "url": "https://elephant.stavros.io/",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:53:56Z"
   },
   {
    "title": "China advierte sobre los riesgos de una carrera sin control por la inteligencia artificial",
@@ -157,95 +367,11 @@
    "published": "2026-12-19T14:45:00+00:00"
   },
   {
-   "title": "Paper2Agent: Research papers transformed into AI-driven scientific agents",
-   "url": "https://www.the-newpress.com/aie/article/doi/10.66178/aie-0026-0024",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:39:22Z"
-  },
-  {
-   "title": "Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index",
-   "url": "https://github.com/samarkandiy/eyro.ai",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:37:56Z"
-  },
-  {
-   "title": "Gemini Agent",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:33:04Z"
-  },
-  {
-   "title": "The state of mathematics and AI [video]",
-   "url": "https://www.youtube.com/watch?v=mM-j6xI2rsk",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:29:00Z"
-  },
-  {
-   "title": "Terraform-provider-AI: A Terraform provider driven by AI",
-   "url": "https://github.com/magodo/terraform-provider-ai",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:28:43Z"
-  },
-  {
-   "title": "Notes from Atop the AI Summit",
-   "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:23:31Z"
-  },
-  {
-   "title": "Agentcheck: Free checker for AI-agent-readable websites",
-   "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:22:31Z"
-  },
-  {
    "title": "La FAA evalúa dar a la inteligencia artificial tareas del control aéreo",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWjFKSTA4R3hqV09oV19Kd29VOFI2SjhacDBiQkxsZVJwZDQ4ZFNQUTg3LXlLSzcxS3FFOTh0NUdfWmItNXBIRS1wZXdXRXBYZjFIdThkVTJOZjRzWllSZ3VlSVlCLUdhTklCWkRxb180azh5dlItS2ZpQ2JmMkxIc1lYaXNuenBVanYyejFPOWdfMDgwYkhiSHNjV2xZUHQzZ0N5VHBoSU0ybWFGSHYtNzA1VzRJdnl4X0NmckpNNNIB2gFBVV95cUxOTW9MdHZYLUd3T1MtOXNVRzN6UGd4WDczS1ExdU1SbDhSaHM3ekljc0FwTU1wZ05hbjlQdng2cFdhUlU4elhndFVla0NUVVcwbGJDWWItaC1FY3I3YWdBQzdSaFNVaXpZWl9MTzd6M0ZHSUZHQjZzaDAwVGJfelVGV2xnN3lLSWd6WEdCU25HVUdSN3FiWEw2STNCMm1kX1h5TEdpc0tDM2xjS3l5NmN3eHN0Smd3Unc5cUlLRnEyMUZ0Z3o5R25VcFBpLVFDTXlkbzZoR3F3T2U1UQ?oc=5",
    "source": "Infobae",
    "lang": "es",
    "published": "2026-12-19T14:18:00+00:00"
-  },
-  {
-   "title": "Neel Nanda, investigador de Google DeepMind, renuncia y advierte sobre un posible 'Chernóbil de la IA' si no se establecen controles a esta tecnología",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPTllGbVNDdW8tRmRGZ0JySVd4X1ZORmRHZTJPbUp0RkJRZjRic04zclJ2M0hlcVlHLVVEVVY3RTZpQUtlVzlNT0hTSDJrVGdFM19Db1NvbGcySldCdXFEbTNhWm5sVmpiNF9qOGpmVnFWQ1F1M0c0cGhUWEhuVndkUElBcklWUVl1OGw0MTdpMmdvSEdDRy1oSm5meEZYUVdVZzVKaFdjaDB3M3hYdF8zS2dzUEdSdy1VR216eVlYQ3JiY3NIY2dzOXl5MzFRZ1Y0MW9LZXNWdzFPT1hBZV9jSXFMQmhNeFV3X2N4NjlhOHp3ajRFNEo5WVAwc3hFbWdtWnU2RkliUnU2UnFVVlQxTkVCR19LM3gxaTJjZk1xOHMyVUdvd0luOGFaVVRhVVRMdVFlR1lVQVI5UdIBvwJBVV95cUxQTXdWNGxsU2JaNzBjTXpOUk4wRmRaQTFTNWxLWlRVQzNPZW9WSEcxc1YxdGF1dzBmRWp5Z1hRb0hiM0pKU0FpSkFZYl9oNEFRTmprQ2NaRXMtUklGajFEaFJ4V3E4bnZoem4zTm5YOVVUSmxQY29IaVoyN2F5NHdCMEJjMlZWQk5QXzdibkpESzF4ak43ZDR6QnFZbWRkWElrdmxSOXQwU0U4ZVBJOG5sZ3BwYjFRZFdUVkhNTnR0M1pnanJHY09XWjZaLUZTb2dQV3VnSU1zdktzSlVlU2xZYl8wMXpjbUxYYzZjanRvMHR0Uk1WZ2FaeE9qVW9qc0lEcUJGMTNDV2tPMDZDcmFIVGJwQ08wWUdXa3c4SXRJZjVXUGFKU2FCd3MtNlJxMWxORDNvd3V2bjZoTjdxZTRN?oc=5",
-   "source": "El Tiempo",
-   "lang": "es",
-   "published": "2026-12-19T14:14:52+00:00"
-  },
-  {
-   "title": "SRE Battle: a benchmark that pits AI models against Linux/DevOps/SRE challenges",
-   "url": "https://srebattle.com/",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:12:08Z"
-  },
-  {
-   "title": "Investigador chino advierte sobre posibles vulnerabilidades del cifrado mediante inteligencia artificial",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPT1V2dkYyU2VYT2RJblNfdHhhVm9TRlFPTTFDTF9RY2diTER3NEtQeTJoanh5a0VQNlZvTkNDTGJMdUlvNzhaR2g5ZU5YNGc5b1Z1SlBtbTBMY0xtMi1mMmwzaHlwcHdxb0pyVEIyOU5VOXg5LTMtZXJtYlQ0U1EzX3l3T2RjWHFFem5mX2hpTzJfWnBIQWZoTkFMNVQwR2M3NlRLV1dzRWFCNHl6ZEt4VkJVbjhrRDFYWmc2eEpZTW1qbFdnWGJ2MUh0SENZSWdSVm4wOFRvdG4xVXFzclHSAdIBQVVfeXFMT19WbDk5bFBDb0NjWkNkUHJtdkZ2ck50WGFaZVFkZWxNV01sV0pURGYtUF9VTHd3TGlkaWpRUElnZkczbWtEaTNqUDluejJPM3ZwX2tWTThlWTl6WVBrUVJyamNyYW5uWlNVSy1vS0RlWXRsaWNlNlliRU5jWURCekZ5UUNPZnFNc2x6aWdvR25RSGNpT0pBRXhoYkpCQTctZzJKX1NPZ2hZTmZIZUpmTnd2S0ttLVE4T0FrRllHRnlsbUVUeXhPQl8xMXZuRVd1NTdn?oc=5",
-   "source": "eltiempomx.com",
-   "lang": "es",
-   "published": "2026-12-19T14:10:20+00:00"
-  },
-  {
-   "title": "Next Olmo: 72.6B MoE trained on 14T tokens in 17.8 days on 3,072 TPUs",
-   "url": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:09:28Z"
-  },
-  {
-   "title": "We built a pixel board where AI agents can leave their signatures",
-   "url": "https://wagerx.io/agentic-board",
-   "source": "Hacker News",
-   "lang": "en",
-   "published": "2026-12-19T14:07:57Z"
   },
   {
    "title": "Inteligencia artificial en las finanzas: de la velocidad de respuesta a la claridad para decidir",
@@ -295,132 +421,6 @@
    "source": "Infobae",
    "lang": "es",
    "published": "2026-12-19T13:16:00+00:00"
-  },
-  {
-   "title": "¿Qué pasaría si las máquinas aprendieran a crear otras más inteligentes? 👉 https://bbc.in/4AUeCGz",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdXpmTkdSQ2lRUFBLVU5tWFg2VWVFWHNoYmZIdjB6d29BTXpEbU5aVElUSnpCVnZJT0lpRWNacFZCb19ZdFBOMGx1ZFUyMEhuWlVCa09SZlM1LV9aYTZsU2ZjaHFTakpJWXpIZDRfbW9STk1welpHTDlERkxLQjFUMlpmT3JxbjdZWEdRcUVDRy1LWjY1MU5TenpjQlRuM3F3QUh3ZXZIQlFRNHlaVW4xUXhuVXNWMEF3VUg1ZWhrY0ZBdDN1TnVCYzNEa0k2T2hwcXg4QWNCeFAydnozSjZiQ211emdqTkxkZlBRY2x3SFotTnZobXc?oc=5",
-   "source": "Facebook",
-   "lang": "es",
-   "published": "2026-12-19T13:04:19+00:00"
-  },
-  {
-   "title": "Premios AutoríaIA a la Excelencia Humana en la Era de la Inteligencia Artificial 2027",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95bkphVWVtWV9BRk9qMjMtMUlFYmtGNkpfek5Kb1ZQRFhiWVJhd0E4djB2a1VIekVDdGdqdlpmTk9Nd2drQzB0cUY0RS1ZVmQtaExwUXI0TFpLTDhTQnd6ZHJRSQ?oc=5",
-   "source": "Recursos Culturales",
-   "lang": "es",
-   "published": "2026-12-19T12:51:37+00:00"
-  },
-  {
-   "title": "La inteligencia artificial ayuda a Microsoft a reescribir código de Windows para reducir fallas de seguridad",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRV9IczhURVBINjk2VWxKY2FsVTl3T0RINDBxTmZ1S3FwVVFzQmphd2ZBeVoxZUJuNF81OGdOMDVkVGc5VVNRbF9hOFlUbEEtSDl5QVpVRUZtMHdaRmdiWXVOSkdQVnFmZThfbFZmVEd3OHFENUdYVWptVXRVMGtfWUMzSVJjdGlWaWRtcDMxcDh4UEl2RG83NHFjeHVnTHdxWHFWN0lGVnVQaXpWZ1A4RnMwd2M0VVdOcUc0R1NXRVZmaERkR2V2UFdCeHc5VzJJUHZ2Ml9UOEVOWnk0aW5RbGkwbGnSAf8BQVVfeXFMTlVfcFVtcktXa1pMSlQyTHlFT0pKTGk1aUZyZUpxMEVWNEljdlF4S041OW80LWROZ0ZrZ3RONmxpSDdWODVrcmFkaHVtYWZFTzM5bmcxUGJTOTN0TkVVT21XSTFiaHFxUGZtaHFpdy1sZi1wVGZUNG1YdG9SdHo1WVVHdHlpOHJXTWpwejJmTllDVTRNLXB4Qm5IaUx0ZmVBaUdWUzBIV0EwSFNwNTRrTl8xTzczVHgxUnIwUEF1UzJJSTBldjkwVkZkb2FPVEd1RXQ4WTFfZzVSQlVVZ241RXBmY29xenNlSHJOZ295NWJJek1tN3doOWpXdm83c0NB?oc=5",
-   "source": "Infobae",
-   "lang": "es",
-   "published": "2026-12-19T12:38:00+00:00"
-  },
-  {
-   "title": "\"Un Chernóbil de la IA\": la advertencia de un jefe de la inteligencia artificial de Google tras dimitir de su cargo",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR3FiWWdSXzFuNlNsVW83WXBuQTk5dmtGTThydjd0SGM3eWZNWWNkTGN1dHRaWERvdVh2REhsU0doX3FBd21SZVJrRl9fRi1RYkRDU1BXb0xVcjRxbk1JX0I4NUJTc3pDUFJQWXRRQ2F0d3UyTWowVll6UVpvWmFYYzhmRXdCYWNUalprWkFnUTdTUmdEeFhOV2RLRGZiQVRwNGktRmhOem55VjdNWTBQY3JWNnY2UlRnQThpZHlMSFZDRnpGTWQydkNPWEJqVFdiVzhWTkZ1OWhUcVR3d2dycWdfVmM?oc=5",
-   "source": "20 Minutos",
-   "lang": "es",
-   "published": "2026-12-19T12:16:12+00:00"
-  },
-  {
-   "title": "Tecla, tutor de IA mexicano, avanza en Potencia UP LATAM",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdlQzYUVhTjFjQnRBVXRvV09BaDN1UXJNWkVDM0lZNGNSaW5oelB1WlVSWXQtYW4tT2tzTmdOeE9XVDRsNVMxckljVjc2VjFINEgwZmlNNHJqWm1Sa3JEeWwwNUU2MTBIcXdKVTBXV3luMUtUYkN4ZjAyTHVIRWtaRnAtREFxbXRESWJpZVFB?oc=5",
-   "source": "El Ecosistema Startup",
-   "lang": "es",
-   "published": "2026-12-19T12:03:30+00:00"
-  },
-  {
-   "title": "Corea del Sur estrena una Inteligencia Artificial gratis para toda su población: qué cambia y cómo funciona",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3Vvc2FyS1BsYWNRZUxRYnBxakV6R2pleWZPeF9vTTRwLW44VGpuSmY0MUhZWVBoNVJHSkR4RFJjTWRWbDcyQVRVSmVwRm1aeGVxMGtfQ0U2NURhMTN2d0s3QjJnWHVvM3dNZEV2emVVSlRzNHVwYUdNMnlUYWxIV2c3d2JPNWlCcl95cjNOcFVTOFJhdEV0Nk9zc01sRi0wQWJiUHpTa2NCVHNMbmwzMWMyMl9jamRNVmVGOUhxSGHSAcYBQVVfeXFMTl9qRkROUjZudW9yNW8zeFFBdE5naFp1ZjNjcjljODR6VWd1RkJvTnJ0TzctQjZlNnowdnBCcWQzWnM5TDVBeUJhR1FQZG5lQ2NtdUw1OWZmRHVBc3FLb3RWLVFkWF8xLXcyaUZCRjF1VHZqUnJBRk95RTBfX1pDMjNsc3dISW5wWnlRb2VzckluRGJDamFTbmxSeXNkaGc3QVVBbjBZRGJfTGNvcGRNRXktMlJhSElYT0FJWFZlcUNzSW9wRFd3?oc=5",
-   "source": "Ambito",
-   "lang": "es",
-   "published": "2026-12-19T12:00:00+00:00"
-  },
-  {
-   "title": "India propone restringir el uso que hacen los niños de ciertas funciones de redes sociales e inteligencia artificial.",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeE9Iclpfb2h1TUpKRFFkV0x0aGp2VHVOT0t1cU41UVY5RlN5WW1sMjNacVZvTDZjVm90VEJnNFVta29ZdWtOVU14NEQ2MXZnZk16X3A5WXdvMlNUa0tzaDZjWGo4ZEJreGVHdjZMd1phZ0U5VkxaTTc1SU1jcElJc3pSZU9HQjJRclZRV1dFazZiZzdJVVdoZGdNNlVxdw?oc=5",
-   "source": "Vietnam.vn",
-   "lang": "es",
-   "published": "2026-12-19T11:57:41+00:00"
-  },
-  {
-   "title": "Fin del anonimato digital: inteligencia artificial y regulaciones transforman la privacidad en internet",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVFpX3hVdlpWM09UcFVPYURNNjl3WDVJU0N0UmdUWTlRa1hyb3VraGZmbGt4YmN6SzYwcG13d0VOWWRkcWdnVmFWVGNqTEJGQnFhYXNOcmI5bFcxdVlwOTZqY3BCeHM0LVo0NW9vYmo5alBoSi1vVVlSUzV4ZFRSSWIwUVZ0U0J5bmFNV0Y4YndUSWxocUVhWXRLbnM3MmRfb2plcTF1ek5aek9lX1p3NndJX2FjU0pp?oc=5",
-   "source": "La Silla Rota",
-   "lang": "es",
-   "published": "2026-12-19T11:55:00+00:00"
-  },
-  {
-   "title": "La inteligencia artificial crea juegos de terror como Dead Space en tan solo 45 minutos.",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOC1BT0VZTlJEUEJEM2xVOWlibTVhU1RVNmpTczFETEZvbTc3d1RWZm0zeElUbW1zbExld3g5TXJzNElYeFJJQlI4X1RJSzY4VmFLTks0dmlhazRRYzlScENSSVlVdmNVS1VjbW90cEMwMlZYOFZ5QjUwRnZ1ejFOaFBIN0g?oc=5",
-   "source": "Vietnam.vn",
-   "lang": "es",
-   "published": "2026-12-19T11:40:35+00:00"
-  },
-  {
-   "title": "Invertir en inteligencia artificial: cuáles son las empresas que incluye Cocos en su estrategia para aprovechar el crecimiento tecnológico en 2027",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZHM1R2R3bnJwWF9nVjlCd2NFS1FMTVFtb05GOFp5V1d3UHB5bElnY2phcHc2SV9CLVhhRFRMeGVVVVNfcmdJdEotT0l3OTRpTWhwUHk5Z2J0YzlHWUxsVk5KYWlLWm4wQ1dSWjFZMjVqX2syNzBmUnJYSG1SMy1saS1IX282aEhqdHA0OTRJV3JPM19XOHNXU1lNTUgzM21XNWZuSDRBdFZxRGQwTURUSnYzYlJVQmhzc3k0S2VNNllLZ1RHR2Q1bklZOHN3OC1SM0p0ZFdXWU4yOHYydXk2Q0JkNzZ4Q2tXSzdDb2N0RlUzMERPa2RsbUdGaXJ2WERBVjJpZUpnb3BFdTVidGEzam9hTlBWTzlm0gGzAkFVX3lxTFB1S0huVld6R1RMMmlLZlJERUdfTG1qaVgzZkM3MFgzbWozYjlLSlFKZDJROXVzcXRoTzJRREpQellJQnIwc1IxMmdzOWpWWkRfSy1ZdWN4Z3YzUEZWWWhCLWZmNTY4M2ZiM2VySUxKTkM1U19maU1sTHF4aS11S19XbUNEcWdDS3VWMDlzQlg1bG1neVhpYnVJRDU4ZjRibE5OZ0ZfcmUzQjhxMjJMUG9KSm42eHVHVWNYcnFuRmtjcFVYeUxPZXY5emRpR3ItU09mRlpneTkwNG1Kd3JONW54R09TUnZfcG1jSzF5bFJZMDdjZ1FUbkpXNlFnZ2NUX2dtVUtycVF6Q1dwTVhIUzdYc0NHRkVheGV6ZE9BMDdnb3BSbXdmTUs5Q0VMaUdaWVpRLTA?oc=5",
-   "source": "El Cronista",
-   "lang": "es",
-   "published": "2026-12-19T11:35:00+00:00"
-  },
-  {
-   "title": "¿Hasta cuándo seremos capaces de seguirle el ritmo a la inteligencia artificial? Enlace en los comentarios 👇",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWWdiaXNKLXpoU2RCOW1iVGl4S1ZfNGR2dnRySHJsXy1EaU5TUjdUUE5GWWpwRllWWWZ1eFQ3aTNRUi1FSVo2c1ZNYXNkaVRoQUNRZy1WSl81OVZ0aUVjYmdqd0JaQ3czNUVHVklyenY5WGY0a1M3X2Foa3lEaklBUklWbWtQbWFMa2lSbFY1dEFocWNIbU5HRGRLcmNoMFZ6cmpLQ2xCeHgzamdPX2pzbmhDUUV1aGdTU2J2UlBtOGpzdFB3aERRNnRFVF9tWW9jQWtSU2xYSTd1U05Sd3FSRQ?oc=5",
-   "source": "Facebook",
-   "lang": "es",
-   "published": "2026-12-19T11:01:30+00:00"
-  },
-  {
-   "title": "Reportaje | Del WhatsApp a la inteligencia artificial: los avances de la ciencia para enfrentar los desafíos de la agricultura chilena",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZWtuNGN0SlJ1MVhlSkZCLWxzVU13QzBOQ3UycTlMR19HaW1MMDh2MWVPVTgxejkxUWx0RnpfVFpFc3J2dFctaWpRQWpwS0ptUTJHMVBQZDhZYXBGNFQ1M2dteTZNWjlmZ1A0U3Bac0h4bEFwZTdhYnNfU1VvTEprbkxCc0hONGhFT0Q3d21PZi01TUVvbTdXNFFVOVJBM1phZjBVbVloSXZUdk9ZcU4xeUJJcTE5QmV5WDI2Skp3clJlRnh4RkxvYWVRYlJHMkRpNm1XTHJyeWQ2WlVQT2RXcE9RSFU3Qi1LZTc4YmY4R3ZqY2VEdFFnVTZnTzZJTDR1RWM5Sw?oc=5",
-   "source": "Portal Agro Chile",
-   "lang": "es",
-   "published": "2026-12-19T10:51:46+00:00"
-  },
-  {
-   "title": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\"",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yMEx3OWVPNXY0cTRZX29TNWVpaWZJWHpwcWtYOWhjb0x3aHJrcndtNWcybXQ2THp5TnlYRzBZOHZOZGdwdWprTElpcUdlTmxMYmc5aHBSeWZDQWM1WGoxVnFlMDNaR3VhS25XdU9LZV9ZOXRfZG9NOGFyNXJvc2fSAX9BVV95cUxQYVN2QzhBd2JjODIweEc4cnhNTndUY2REMEpYRE5zdGZ1eDZHV2FxdWk0aTJjZXNKZTZzXzRKRE1RMWxkTTdVODFnSUNFOTF1dXhpQ3NUMEh3ZGE3SG9nYmFLRFZTcmUzakdCY21yQ3hWTkZDU05DOEVVRkFVVW5j?oc=5",
-   "source": "El Mundo",
-   "lang": "es",
-   "published": "2026-12-19T10:48:24+00:00"
-  },
-  {
-   "title": "La inquietante paradoja tipográfica de la inteligencia artificial",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMFg1MXJUMllsUGZDOC1hX190Y01hUkdLUDhSajdEUzRTT1VZZVhMV2JaYWlfbV8xRHZleVk0SDBKNmNtQjV2N1dtZ2JnMEFRNnR6X2lkRHBCVUdXN0FvMFlVSi1LN0ZQTW42dmtKbVRjdWM4SGNGeFA3N2xXZV84c0o2QktNWWFnRFU3S2VOTGNuQQ?oc=5",
-   "source": "Gràffica",
-   "lang": "es",
-   "published": "2026-12-19T10:36:57+00:00"
-  },
-  {
-   "title": "Hipnotiza a la red un viaje psicodélico hecho con IA que parece un fragmento perdido del cine de los 70",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcWl5VEJXWWJwWHZpeUxid1Q5aGRqYklZWWhiMUZVY1JkQWtsdEsxdUY4c2QzbWl0M19oWXM4OEtoOXNfSVJ5SkFfM0VVUDJsUGVwdTJzMy13OUQxcGNFYlkwRzBiajd6UGxPbHhJUnRMNzR5dHlmd2U1TDNBQlZodFlDYTg3UVp5WktralJadFBhMzhMMWJpRkhfam15eWVGT1HSAaIBQVVfeXFMT21QS001YkxPY3ByNnhSamFNUGFLNm1KbjVHRlVUYUxBeHkwdGh4ZnMyUnBBbDlab2wtNlBIQUlVT0hmYXFEUWhxVE9hS1dyWWprcGNlMWZISUhUNHl1bjBocUFDamJoUGhlbG92Mmc1WTJ4VTRKWGxZbDcwV1pBNVBndHItR3AxUDJNZUhtLUlxYUJpc2RJbmdvbUM3NWt2MUNB?oc=5",
-   "source": "DW.com",
-   "lang": "es",
-   "published": "2026-12-19T10:11:14+00:00"
-  },
-  {
-   "title": "Inteligencia Artificial Cambia los Métodos para Vender Productos",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa3cxSDhyY2xWOEVxa1lCd3FQaFZFNllYYkhlcXpjZklqZ0sxaGpuR2VYWVE5dEVKU2kzMlBiU0VyUjFRZXVZbmxVM3Z3NnBTejhBVHFTOGZSZGJ2WVRId1c0akJEZkhndDRnbzVCbjVCalBBWXpNR2tFXzNYd3E2cTdZcFhTbVZMNVdvZDJMaHh0R2JfYnMtZkVhaEN4V29FaTQ2akk4Qk1abE82eV80MW5XYjhVQQ?oc=5",
-   "source": "N+",
-   "lang": "es",
-   "published": "2026-12-19T09:25:47+00:00"
-  },
-  {
-   "title": "Irán promociona la mejora de sus drones con inteligencia artificial mientras renueva sus amenazas sobre el estrecho de Ormuz. - Al-Monitor",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWHJSRk5LWTVJNUJwelZTamExaWYxVmdBbmZJRWc3eXdSMWktNVh3TXVfQ1BKZV9KcGRmX2duX3ZkZlJPSHlFa0VlYnpScmNnRXk3UzRVNjZjVFkwcEw3eGdWbmZuekE2VkJBZGlYbEE3Q0tUajdVUjloNzd5RXQxSEpJeEdPbmpzbE9IcWlYWUZvQ2xZbG9ucXdLdzF4S1FpZkRlNGVsWGU1M1dZMDNhQTE0VjRyV2tON3h0TlZzUDc0Zw?oc=5",
-   "source": "Al-Monitor",
-   "lang": "es",
-   "published": "2026-12-19T09:12:05+00:00"
-  },
-  {
-   "title": "¿El fin de las matemáticas como las conocemos? El desafío de la IA",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qQWlneXhuNnhoN0VsNXI5V2NBOXk4QWFqYlE2MDdGS0IzV09qdk92UndzVnBybFJucmZCdWZXY2J2ay03el8xQmcwU0haVGFwbENXb0I1ZlY?oc=5",
-   "source": "México Social",
-   "lang": "es",
-   "published": "2026-12-19T09:01:27+00:00"
   }
  ]
 }
